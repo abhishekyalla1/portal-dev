@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>OfferLens · Job post review</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <div class="shell">
+    <div class="logo"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="3.4" aria-hidden="true"><circle cx="15" cy="15" r="11"/><path d="m23 23 10 10M9 15l4 4 8-9"/></svg>OfferLens</div>
+    <span class="offline"><i></i> Runs on this device</span>
+  </div>
+</header>
+<main class="shell">
+  <div class="intro">
+    <div><div class="kicker">JOB POST REVIEW &nbsp; / &nbsp; ENGLISH</div>
+    <h1>Before you <em>reply.</em></h1>
+    <p>Review the wording of a job post and prepare questions for the recruiter.</p></div>
+    <button id="export"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 15v6h16v-6"/></svg> Save questions</button>
+  </div>
+  <div class="grid">
+    <section class="editor">
+      <div class="top"><h2>Job message</h2><button class="quiet" id="clear">Clear text</button></div>
+      <div class="samples"><span>Examples</span><button data-example="0">Walk-in</button><button data-example="1">Internship</button><button data-example="2">Offer letter</button></div>
+      <label for="input" class="sr">Paste the job post without personal details</label>
+      <textarea id="input" maxlength="12000" placeholder="Paste a job post here. Leave out any personal details." spellcheck="false"></textarea>
+      <div class="meta"><span id="count"></span><span>Nothing saved or uploaded</span></div>
+      <div class="actions"><button class="primary" id="review">Review message <span aria-hidden="true">→</span></button></div>
+      <div id="evidence" hidden><h3>Matched phrases</h3><div id="annotated"></div></div>
+    </section>
+    <section class="results" aria-labelledby="heading">
+      <div class="top"><h2 id="heading">Review notes</h2><span class="total" id="total" aria-live="polite"></span></div>
+      <div id="summary"></div>
+      <div id="findings"></div>
+      <div class="caution">These rules only match phrases. They can miss context and cannot verify a company, a sender or a job.</div>
+    </section>
+  </div>
+  <footer><span>OfferLens &nbsp; / &nbsp; Abhishek Yalla</span><span>6 rules · No account required</span></footer>
+</main>
+<script src="review.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
